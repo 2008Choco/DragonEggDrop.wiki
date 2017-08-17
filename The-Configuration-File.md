@@ -107,7 +107,7 @@ While still being a part of the [Particles](https://github.com/2008Choco/DragonE
 * **HELIX:** A spiraling helix of particles
 * **OPEN_END_HELIX:** A spiraling helix of particles that gradually closes as it decreases to the portal
 
-If none of the above suit the desired shape, "CUSTOM" may be selected to grant access to the [x-coord-expression and z-coord-expression](https://github.com/2008Choco/DragonEggDrop/wiki/The-Configuration-File#xcoordexpression-and-zcoordexpression) configuration options.
+If none of the above suit the desired shape, "CUSTOM" may be selected to grant access to the [x-coord-expression and z-coord-expression](https://github.com/2008Choco/DragonEggDrop/wiki/The-Configuration-File#x-coord-expression-and-z-coord-expression) configuration options.
 
 ### x-coord-expression and z-coord-expression
 Each expression affects the axis of the particles respectively. The y axis is not changeable due to its constant decreasing value. These expressions come preset with defined functions and variables which are further explained in the [Advanced Particle Equations](https://github.com/2008Choco/DragonEggDrop/wiki/Advanced-Particle-Equations) page.
