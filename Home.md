@@ -3,7 +3,7 @@
 ## Resources
 * [DragonEggDrop Commands](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands)
 * [Permission Nodes](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes)
-* The Configuration File
-* Advanced Particle Equations
+* [The Configuration File](https://github.com/2008Choco/DragonEggDrop/wiki/The-Configuration-File)
+* [Advanced Particle Equations](https://github.com/2008Choco/DragonEggDrop/wiki/Advanced-Particle-Equations)
 * Creating Custom Dragons
 * Working with the API
