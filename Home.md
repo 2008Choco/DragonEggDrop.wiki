@@ -1,0 +1,9 @@
+**DragonEggDrop - Revival** is a Bukkit / Spigot server modification that heavily modifies the rewards and respawn capabilities of the Ender Dragon in Minecraft 1.9+. This resource allows users to customize various features in the end with advanced and efficient function and template parsing. The project is a fork and continuation of [NinjaStix](https://www.spigotmc.org/resources/authors/ninjastix.179133/)'s abandoned [DragonEggDrop](https://www.spigotmc.org/resources/dragoneggdrop.22072/) resource found on SpigotMC.
+
+## Resources
+* DragonEggDrop Commands
+* Permission Nodes
+* The Configuration File
+* Advanced Particle Equations
+* Creating Custom Dragons
+* Working with the API
