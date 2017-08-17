@@ -99,7 +99,7 @@ Particles are spawned in "streams" which are quite simply vertical lines of part
 The interval of time (in ticks) in which particles will be spawned. 1 second = 20 ticks
 
 ## Particles.Advanced
-While still being a part of the [Particles](https://github.com/2008Choco/DragonEggDrop/wiki/The-Configuration-File#Particles) configuration option, this section is an extremely flexible equation parsing only usable by those who understand how to create custom mathematical equations for particles. These options go beyond the basic options in the Particles category but will allow for more creative particles after the death of the dragon. To learn how to use this feature, the [Advanced Particle Equations](https://github.com/2008Choco/DragonEggDrop/wiki/Advanced-Particle-Equations) page will explain this section in greater depth.
+While still being a part of the [Particles](https://github.com/2008Choco/DragonEggDrop/wiki/The-Configuration-File#particles) configuration option, this section is an extremely flexible equation parsing only usable by those who understand how to create custom mathematical equations for particles. These options go beyond the basic options in the Particles category but will allow for more creative particles after the death of the dragon. To learn how to use this feature, the [Advanced Particle Equations](https://github.com/2008Choco/DragonEggDrop/wiki/Advanced-Particle-Equations) page will explain this section in greater depth.
 
 ### preset-shape
 **DragonEggDrop - Revival** comes with 3 pre-configured particle equations to display various shapes after the death of the dragon.
