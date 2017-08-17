@@ -1,5 +1,7 @@
 Particle equations are one of the more powerful features of **DragonEggDrop - Revival** and has the potential to give server owners the utmost control over the particles displayed after the death of the dragon. Evidently, this feature was created for those more skilled in mathematics and the understanding of particles shapes (unlike myself). If you are capable of creating advanced particle equations, please do send them my way through the [Issue Tracker](https://github.com/2008Choco/DragonEggDrop/issues) with a video or gif of the animation and it may be added as a preset function much like `HELIX` or `OPEN_END_HELIX`.
 
+In order to begin creating an equation, the [Particles.Advanced.preset-shape](https://github.com/2008Choco/DragonEggDrop/wiki/The-Configuration-File#preset-shape) configuration option must be set to `CUSTOM`. If this value is not set, the custom functions will not be parsed and will be ignored with the preset value instead.
+
 ## The Rules of Equation Parsing
 When writing equations, it's worth noting that there are 3 very strict limitations.
 1. These equations are fixed on the x and z plains. You cannot modify the y coordinate
