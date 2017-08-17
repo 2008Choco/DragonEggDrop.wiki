@@ -60,9 +60,6 @@ The configuration file will generate with relatively fair configuration options 
     respawn-on-death: true
     death-respawn-delay: 300
     
-    # Whether the countdown will run even when out of the end
-    countdown-across-world: false
-    
     # Announcement message animation
     announce-messages:
     - '&6Dragon respawning in &e%formatted-time%'
@@ -120,9 +117,6 @@ Both of these options coincide together. If `respawn-on-join` is set to false, `
 
 ## respawn-on-death and death-respawn-delay
 Both of these options coincide together. If `respawn-on-death` is set to false, `death-respawn-delay` will take no effect. The `respawn-on-death` configuration option determines whether the dragon will attempt to respawn after it has been killed. If set to true, "death-respawn-delay" declares the time it will take (in seconds) for the dragon to respawn. If a dragon exists in the world as the respawn occurs, the countdown will continue but the respawn process will fail.
-
-## countdown-across-world
-Setting this value to true will let the respawn countdown continue even if the players are not in The End. Otherwise, if set to false, the countdown will stop after leaving The End.
 
 ## announce-messages
 A list of Strings which will be iterated over in sequential order to all players in The End every second as the time decreases. The variables `%formatted-time%` and `%time%` will be parsed and replaced as they are displayed to players. `%formatted-time%` will display the time in a formated manor such as "10 minutes 34 seconds", whereas `%time%` will display the time in seconds such as "634".
