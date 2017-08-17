@@ -4,9 +4,9 @@ Permission nodes grant access to various features in **DragonEggDrop - Revival**
 **Description:** Grants access to all permission nodes in DragonEggDrop  
 **Default:** Op  
 **Children:**
-* [dragoneggdrop.help](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdrop.help)
-* [dragoneggdrop.reload](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdrop.reload)
-* [dragoneggdrop.template.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdrop.template.*)
+* [dragoneggdrop.help](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdrophelp)
+* [dragoneggdrop.reload](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropreload)
+* [dragoneggdrop.template.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroptemplate*)
 
 ## dragoneggdrop.help
 **Description:** Grant access to the [/dragoneggdrop help](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragoneggdrop) command  
@@ -20,9 +20,9 @@ Permission nodes grant access to various features in **DragonEggDrop - Revival**
 **Description:** Grant access to the [/dragontemplate](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragontemplate) command and all its subcommands  
 **Default:** Op  
 **Children:**
-* [dragoneggdrop.template.list](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdrop.template.list)
-* [dragoneggdrop.template.info](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdrop.template.info)
-* [dragoneggdrop.template.edit.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdrop.template.edit.*)
+* [dragoneggdrop.template.list](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroptemplatelist)
+* [dragoneggdrop.template.info](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroptemplateinfo)
+* [dragoneggdrop.template.edit.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroptemplateedit*)
 
 ## dragoneggdrop.template.list:
 **Description:** Grant access to the [/dragontemplate list](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragontemplate) command  
@@ -36,8 +36,8 @@ Permission nodes grant access to various features in **DragonEggDrop - Revival**
 **Description:** Grant access to the [/dragontemplate <template> edit](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragontemplate) command and all its subcommands  
 **Default:** Op  
 **Children:**
-* [dragoneggdrop.template.edit.addloot](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdrop.template.edit.addloot)
-* [dragoneggdrop.template.edit.set](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdrop.template.edit.set)
+* [dragoneggdrop.template.edit.addloot](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroptemplateeditaddloot)
+* [dragoneggdrop.template.edit.set](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroptemplateeditset)
 
 ## dragoneggdrop.template.edit.addloot
 **Description:** Grant access to the [/dragontemplate <template> edit addloot [weight]](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragontemplate) command  
