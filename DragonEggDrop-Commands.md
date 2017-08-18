@@ -8,8 +8,8 @@ This resource has minimal amounts of commands due to most features being applica
 * **/dragoneggdrop reload** - Reload all dragon templates and configuration data
 
 ## DragonTemplate
-**Aliases:** /dragontemplates, /template, /templates
-**Syntax:** /dragontemplate <list|<template>> <(view/info)|edit>
+**Aliases:** /dragontemplates, /template, /templates  
+**Syntax:** /dragontemplate <list|<template>> <(view/info)|edit>  
 **Arguments:**
 * **/dragoneggdrop list** - List all loaded dragon templates
 * **/dragoneggdrop <template> info** - View information about the specified template
