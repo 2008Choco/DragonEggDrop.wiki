@@ -9,8 +9,8 @@ This resource has minimal amounts of commands due to most features being applica
 
 ## DragonTemplate
 **Aliases:** /dragontemplates, /template, /templates  
-**Syntax:** /dragontemplate <list|<template>> <(view/info)|edit>  
+**Syntax:** /dragontemplate <list|\<template\>> <(view/info)|edit>  
 **Arguments:**
 * **/dragoneggdrop list** - List all loaded dragon templates
-* **/dragoneggdrop <template> info** - View information about the specified template
-* **/dragoneggdrop <template> edit addloot [weight]** - Add an item from hand to the selected templates loot with an optional weight value. Weight defaults to 1 if not specified​
+* **/dragoneggdrop \<template\> info** - View information about the specified template
+* **/dragoneggdrop \<template\> edit addloot [weight]** - Add an item from hand to the selected templates loot with an optional weight value. Weight defaults to 1 if not specified​
