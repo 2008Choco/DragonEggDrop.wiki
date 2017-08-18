@@ -9,7 +9,7 @@ For either option, a file must be created. When creating a file, you must be min
 * The file name MUST be unique
 * The file name cannot contain spaces (' ' or \u0020)
 
-The name of the file does not necessarily need to match the name of the dragon. The dragon's name is configured within the file itself, but the file name is used merely as a reference in-game for the [/dragontemplate](https://github.com/2008Choco/DragonEggDrop/wiki/_new) command
+The name of the file does not necessarily need to match the name of the dragon. The dragon's name is configured within the file itself, but the file name is used merely as a reference in-game for the [/dragontemplate](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragontemplate) command
 
 ![Copying a File](https://user-images.githubusercontent.com/10508906/29384186-33a5eea8-82a1-11e7-8fc3-e83d7a1e5d36.png)
 
