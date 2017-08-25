@@ -5,5 +5,5 @@
 * [Permission Nodes](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes)
 * [The Configuration File](https://github.com/2008Choco/DragonEggDrop/wiki/The-Configuration-File)
 * [Advanced Particle Equations](https://github.com/2008Choco/DragonEggDrop/wiki/Advanced-Particle-Equations)
-* Creating Custom Dragons
+* [Creating Custom Dragons](https://github.com/2008Choco/DragonEggDrop/wiki/Creating-Custom-Dragons)
 * Working with the API
