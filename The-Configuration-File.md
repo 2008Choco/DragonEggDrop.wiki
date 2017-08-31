@@ -1,7 +1,7 @@
 One of the core components of **DragonEggDrop - Revival** is its customizability and feature diversity. Many of these features can be taken advantage of through the use of the plugin's configuration file. The configuration file is ever-expanding and will have features added and removed between releases. Although most options are documented when initially generated, this page will go into depth on what each feature will do.
 
 ## Default Configuration File
-The configuration file will generate with relatively fair configuration options (including a few dragon templates - see Creating Custom Dragons). The below default configuration file is up to date as of [version 1.4.0](https://github.com/2008Choco/DragonEggDrop/releases/tag/1.4.0) and later.
+The configuration file will generate with relatively fair configuration options (including a few dragon templates - see [Creating Custom Dragons](https://github.com/2008Choco/DragonEggDrop/wiki/Creating-Custom-Dragons)). The below default configuration file is up to date as of [version 1.4.0](https://github.com/2008Choco/DragonEggDrop/releases/tag/1.4.0) and later.
 
     # DO NOT REMOVE OR MODIFY #
     version: 2
