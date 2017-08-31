@@ -59,6 +59,13 @@ The configuration file will generate with relatively fair configuration options 
     # Respawn dragon on death? (delay is in seconds)
     respawn-on-death: true
     death-respawn-delay: 300
+
+    # Whether summoning the dragon with crystals is possible or not. If false, crystals will merely drop as items when the 
+    process attempts to start
+    allow-crystal-respawns: true
+    
+    # Stop any running countdowns when a dragon is respawned before the respawn timer hits 0 (i.e. with end crystals)
+    strict-countdown: true
     
     # Announcement message animation
     announce-messages:
@@ -117,6 +124,12 @@ Both of these options coincide together. If `respawn-on-join` is set to false, `
 
 ## respawn-on-death and death-respawn-delay
 Both of these options coincide together. If `respawn-on-death` is set to false, `death-respawn-delay` will take no effect. The `respawn-on-death` configuration option determines whether the dragon will attempt to respawn after it has been killed. If set to true, "death-respawn-delay" declares the time it will take (in seconds) for the dragon to respawn. If a dragon exists in the world as the respawn occurs, the countdown will continue but the respawn process will fail.
+
+## allow-crystal-respawns
+An option to determine whether players are capable of manually respawning the Ender Dragon with end crystals on the portal. If this is set to false, the plugin will recognize that the player attempted to respawn the dragon and will pop all crystals off onto the ground as an item. Otherwise, if set to true, it is recommended to have `strict-countdown` set to true in order to have the countdown reset back to its configured value once the dragon has been spawned.
+
+## strict-countdown
+If a dragon was manually spawned while a countdown is running, the countdown will be halted as if it had hit 0 and the dragon will continue to respawn as normal. This is recommended to be set to true unless you encourage the respawning of dragons before the timer hits 0. This is known to cause issues, however, therefore it is not recommended. 
 
 ## announce-messages
 A list of Strings which will be iterated over in sequential order to all players in The End every second as the time decreases. The variables `%formatted-time%` and `%time%` will be parsed and replaced as they are displayed to players. `%formatted-time%` will display the time in a formated manor such as "10 minutes 34 seconds", whereas `%time%` will display the time in seconds such as "634".
