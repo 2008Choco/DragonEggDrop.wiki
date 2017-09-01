@@ -1,4 +1,4 @@
-As of **DragonEggDrop - Revival** version _1.4.0-BETA1_, the ability to create custom dragons is possible! Previously a loot.yml was required and all configuration options were global to all dragons spawned in the end. Since then, the loot.yml was deprecated and replaced with dragon templates. Templates are easily configurable YAML files found in the `DragonEggDrop/dragons` folder that will be parsed and loaded as the plugin starts and randomly applied when a dragon respawns in The End. By default, there are 12 dragon templates created by the plugin on the first run. The dragon names and bar styles are pre-configured, but the loot is not ideal (unless players enjoy sticks). 
+As of **DragonEggDrop - Revival** version _1.4.1_, the ability to create custom dragons is possible! Previously a loot.yml was required and all configuration options were global to all dragons spawned in the end. Since then, the loot.yml was deprecated and replaced with dragon templates. Templates are easily configurable YAML files found in the `DragonEggDrop/dragons` folder that will be parsed and loaded as the plugin starts and randomly applied when a dragon respawns in The End. By default, there are 12 dragon templates created by the plugin on the first run. The dragon names and bar styles are pre-configured, but the loot is not ideal (unless players enjoy sticks). 
 
 ## Creating a New Template
 There are 2 ways to start creating a template
@@ -45,6 +45,11 @@ Using the example of Tilenth.yml, one of the default dragon template files, the 
     
     announce-respawn: true
     spawn-weight: 0.05
+
+    attributes:
+      GENERIC_MAX_HEALTH: 600
+      GENERIC_ARMOR: 15
+      GENERIC_ATTACK_DAMAGE: 9
     
     loot:
       '1':
@@ -95,6 +100,9 @@ Whether the dragon's name will be announced in chat when it spawns or not. If se
 
 ## spawn-weight
 The weight chance that the dragon will respawn. Weight is defined as weight over the sum of all weight. For example, if 2 dragons are created, one with a weight of 2 and the other 7, the first dragon will have a 2/9 chance to spawn whereas the second dragon will then have a 7/9 chance to spawn (2 + 7 = 9, the sum of all weight). This option supports decimal values.
+
+## attributes
+Attributes are a feature implemented by Mojang to determine the qualities or attributes so to speak, of an entity. There is a large list of attributes which may be found on [Spigot's Attribute List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html) (or, for more detail, on [Minecraft's Attribute Wiki](https://minecraft.gamepedia.com/Attribute)). Attributes may be applied similarly to [enchantments](https://github.com/2008Choco/DragonEggDrop/wiki/Creating-Custom-Dragons#enchantments) in the [loot](https://github.com/2008Choco/DragonEggDrop/wiki/Creating-Custom-Dragons#loot) section where a key (Spigot's attribute page lists all valid attributes) may be mapped to a decimal value from 0 to the maximum of the attribute. Any attribute listed in this section will be applied to the dragon when it is spawned. 
 
 ## loot
 A list of all possible loot items that may be spawned in a chest. If the [chest-spawn-chance](https://github.com/2008Choco/DragonEggDrop/wiki/Creating-Custom-Dragons#chest-spawn-chance) is set to 0, this section may be left empty. All items must be categorized with an arbitrary tag (i.e. '1', '2', '3', 'potato') due to the limitations of YAML syntax.
