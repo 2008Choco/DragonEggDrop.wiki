@@ -1,6 +1,6 @@
 As of **DragonEggDrop - Revival** version _1.4.1_, DragonEggDrop allows you, as the server owner, to define dragon templates to customize a set of dragons to spawn in the end. Templates are easily configurable YAML files found in the `DragonEggDrop/dragons` folder that will be parsed and loaded as the plugin enables and randomly applied when a dragon respawns in The End. By default, there are 12 dragon templates created by the plugin on the first run. The dragon names and bar styles are pre-configured and will have default loot which should be optimal for survival servers.
 
-As of **DragonEggDrop - Revival** version _1.8.0_, the loot system is now driven entirely by loot tables - a system inspired by [Minecraft's loot table system](https://minecraft.gamepedia.com/Loot_table). These loot tables are a powerful JSON file that define a set of loot pools to be generated when the dragon has been killed. See here for information on loot tables.
+As of **DragonEggDrop - Revival** version _1.8.0_, the loot system is now driven entirely by loot tables - a system inspired by [Minecraft's loot table system](https://minecraft.gamepedia.com/Loot_table). These loot tables are a powerful JSON file that define a set of loot pools to be generated when the dragon has been killed. See [here](https://github.com/2008Choco/DragonEggDrop/wiki/Creating-a-Loot-Table) for information on loot tables.
 
 ## Creating a New Template
 There are 2 ways to start creating a template
@@ -102,4 +102,4 @@ Attributes are a feature implemented by Mojang to determine the qualities or att
 ## loot
 A string defining which loot table should be used to generate the loot for the dragon upon death. The loot table name must match the file name found in the `loot_tables` directory in the plugin's root directory. (`plugins/DragonEggDrop/loot_tables/`) without the file extension. If this option is not specified or is invalid, vanilla behaviour will be used and a dragon egg will be generated instead.
 
-For information on how to write a loot table, see the wiki on loot tables.
+For information on how to write a loot table, see the [wiki on loot tables](https://github.com/2008Choco/DragonEggDrop/wiki/Creating-a-Loot-Table).
