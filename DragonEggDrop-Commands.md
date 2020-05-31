@@ -20,7 +20,8 @@ This resource has minimal amounts of commands due to most features being applica
 **Syntax:**
 * `/dragonrespawn <start|cancel|template>`
 * `/dragonrespawn start [time] [world] [template] [loot_table_override]`
-* `/dragonrespawn template <get|set>`  
+* `/dragonrespawn template <get|set>`
+
 **Arguments:**
 * `/dragonrespawn start` - Force start a dragon respawn if one is not already started. You may optionally specify the following:
   * `[time]` - The duration it will take before the dragon starts respawning (i.e. `2w7d1h5m30s`). Defaults to the configured value
