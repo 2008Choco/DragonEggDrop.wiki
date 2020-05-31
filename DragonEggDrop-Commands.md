@@ -16,7 +16,7 @@ This resource has minimal amounts of commands due to most features being applica
 * `/dragoneggdrop \<template\> info` - View information about the specified template
 
 ## DragonRespawn
-**Aliases:** `/respawndragon`
+**Aliases:** `/respawndragon`  
 **Syntax:**
 * `/dragonrespawn <start|cancel|template>`
 * `/dragonrespawn start [time] [world] [template] [loot_table_override]`
