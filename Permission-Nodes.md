@@ -21,15 +21,15 @@ Permission nodes grant access to various features in **DragonEggDrop - Revival**
 * [dragoneggdrop.respawn.template](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroprespawntemplate)
 
 ## dragoneggdrop.respawn.stop:
-**Description:** Grant access to the [/dragonrespawn stop](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragonrespawn) command
+**Description:** Grant access to the [/dragonrespawn stop](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragonrespawn) command  
 **Default:** Op
 
 ## dragoneggdrop.respawn.start:
-**Description:** Grant access to the [/dragonrespawn start](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragonrespawn) command
+**Description:** Grant access to the [/dragonrespawn start](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragonrespawn) command  
 **Default:** Op
 
 ## dragoneggdrop.respawn.template:
-**Description:** Grant access to the [/dragonrespawn template](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragonrespawn) command
+**Description:** Grant access to the [/dragonrespawn template](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragonrespawn) command  
 **Default:** Op
 
 ## dragoneggdrop.template.*:
