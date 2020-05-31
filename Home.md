@@ -6,4 +6,4 @@
 * [The Configuration File](https://github.com/2008Choco/DragonEggDrop/wiki/The-Configuration-File)
 * [Advanced Particle Equations](https://github.com/2008Choco/DragonEggDrop/wiki/Advanced-Particle-Equations)
 * [Creating Custom Dragons](https://github.com/2008Choco/DragonEggDrop/wiki/Creating-Custom-Dragons)
-* Working with the API
+* [Creating a Loot Table](https://github.com/2008Choco/DragonEggDrop/wiki/Creating-a-Loot-Table)
