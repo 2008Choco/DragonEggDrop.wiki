@@ -176,3 +176,26 @@ For instance, if you have three elements with the weights `[ 10.0, 2.5, 0.5 ]`, 
 * `(10.0 / (10.0 + 2.5 + 0.5)) * 100 = 77%`
 * `(2.5 / (10.0 + 2.5 + 0.5)) * 100 = 19%`
 * `(0.5 / (10.0 + 2.5 + 0.5)) * 100 = 4%`
+
+# My Loot Table Won't Load!
+If you are struggling with the loot table not loading in game, it's possible that DragonEggDrop could not recognize some of the options or you have malformated your JSON and it could not be read properly. Luckily for you, DragonEggDrop recognizes these issues quite well and will inform you of any startup errors with your loot tables in the console while the plugin is starting (or reloaded using `/dragoneggdrop reload`). A startup error may look something like this:
+
+![DragonEggDrop Loot Table Warnings](https://i.imgur.com/aaUO8ZL.png)
+```
+[Server thread/INFO]: [DragonEggDrop] Loading loot tables...
+[Server thread/WARN]: [DragonEggDrop] Could not load loot table "example_loot_table.json"
+[Server thread/WARN]: [DragonEggDrop] Unknown operation for attribute modifier "generic_max_health". Expected "add_number", "add_scalar" or "multiply_scalar_1"
+[Server thread/WARN]: [DragonEggDrop] Could not load loot table "legendary_dragon.json"
+[Server thread/WARN]: [DragonEggDrop] Could not create item of type "minecraft:iron_met" for item loot pool. Does it exist?
+[Server thread/WARN]: [DragonEggDrop] Ensure all values are correct and run the JSON through a validator such as https://jsonformatter.curiousconcept.com/
+```
+As you can see, the errors should be clear enough to help you resolve any issues you may have. Unfortunately only one error will appear at any given time, but this in combination with the `/dragoneggdrop reload` command should help you get things resolved in no time! Still having issues? [Contact support](https://github.com/2008Choco/DragonEggDrop/wiki/Creating-a-Loot-Table#questions)
+
+# How do I Use My Loot Table?
+Now that you've created a loot table and made sure that DragonEggDrop can load it successfully, you have two options to use your loot table.
+
+1. Define the `loot` option in your dragon template (see [Creating a Custom Dragon](https://github.com/2008Choco/DragonEggDrop/wiki/Creating-Custom-Dragons#loot))
+2. Respawn a dragon template with a loot table override using `/dragonrespawn start <time> <world> <template> your_loot_table`
+
+# Questions?
+I understand that this loot system may be confusing to many. For this reason, the default loot tables should be sufficient enough for most survival servers. However, if you insist on creating your own loot tables (which is encouraged!) but are still struggling with the structure, please contact Choco through [the official Discord](http://discord.choco.wtf)
