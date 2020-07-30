@@ -4,11 +4,11 @@ Permission nodes grant access to various features in **DragonEggDrop - Revival**
 **Description:** Grants access to all permission nodes in DragonEggDrop  
 **Default:** Op  
 **Children:**
-* [dragoneggdrop.reload](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropreload)
-* [dragoneggdrop.respawn.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroprespawn)
-* [dragoneggdrop.template.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroptemplate)
+* [dragoneggdrop.command.reload](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropreload)
+* [dragoneggdrop.command.respawn.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroprespawn)
+* [dragoneggdrop.command.template.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroptemplate)
 
-## dragoneggdrop.reload
+## dragoneggdrop.command.reload
 **Description:** Grant access to the [/dragoneggdrop reload](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragoneggdrop) command  
 **Default:** Op
 
