@@ -9,18 +9,19 @@ This resource has minimal amounts of commands due to most features being applica
 
 ## DragonTemplate
 **Aliases:** `/dragontemplates`, `/template`, `/templates`  
-**Syntax:** `/dragontemplate <list|<template>> <(view/info)|edit>`  
+**Syntax:** `/dragontemplate <list|<template>> <(view/info)|generateloot>`  
 **Arguments:**
 * `/dragoneggdrop list` - List all loaded dragon templates
   * You may also use `/dragontemplates` or `/templates` as an alias to this command
 * `/dragoneggdrop \<template\> info` - View information about the specified template
+* `/dragoneggdrop \<template\> generateloot` - Generate a chest at the command executor's feet with random loot from the loot table of a given template​
 
 ## DragonRespawn
 **Aliases:** `/respawndragon`  
 **Syntax:**
 * `/dragonrespawn <start|cancel|template>`
 * `/dragonrespawn start [time] [world] [template] [loot_table_override]`
-* `/dragonrespawn template <get|set> [world]`
+* `/dragonrespawn template <set|<world>> [world]`
 
 **Arguments:**
 * `/dragonrespawn start` - Force start a dragon respawn if one is not already started. You may optionally specify the following:
@@ -29,5 +30,5 @@ This resource has minimal amounts of commands due to most features being applica
   * `[template]` - The template that should be spawned. Defaults to a weighted random selected template
   * `[loot_table_override]` - The loot table that should be used to generate loot. Defaults to the template's loot table will be used
 * `/dragonrespawn cancel` - Cancel the current dragon respawn (if one is in progress)
-* `/dragonrespawn template get [world]` - Check which template will be spawned if a respawn is in progress
+* `/dragonrespawn template [world]` - Check which template will be spawned if a respawn is in progress
 * `/dragonrespawn template set <template> [world]` - Set which template will be spawned if a respawn is in progress
