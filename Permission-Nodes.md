@@ -4,45 +4,45 @@ Permission nodes grant access to various features in **DragonEggDrop - Revival**
 **Description:** Grants access to all permission nodes in DragonEggDrop  
 **Default:** Op  
 **Children:**
-* [dragoneggdrop.command.reload](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropreload)
-* [dragoneggdrop.command.respawn.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroprespawn)
-* [dragoneggdrop.command.template.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroptemplate)
+* [dragoneggdrop.command.reload](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandreload)
+* [dragoneggdrop.command.respawn.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandrespawn)
+* [dragoneggdrop.command.template.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandtemplate)
 
 ## dragoneggdrop.command.reload
 **Description:** Grant access to the [/dragoneggdrop reload](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragoneggdrop) command  
 **Default:** Op
 
-## dragoneggdrop.respawn.*:
+## dragoneggdrop.command.respawn.*:
 **Description:** Grant access to the [/dragonrespawn](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragonrespawn) command and all its subcommands  
 **Default:** Op  
 **Children:**
-* [dragoneggdrop.respawn.stop](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroprespawnstop)
-* [dragoneggdrop.respawn.start](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroprespawnstart)
-* [dragoneggdrop.respawn.template](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroprespawntemplate)
+* [dragoneggdrop.command.respawn.stop](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandrespawnstop)
+* [dragoneggdrop.command.respawn.start](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandrespawnstart)
+* [dragoneggdrop.command.respawn.template](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandrespawntemplate)
 
-## dragoneggdrop.respawn.stop:
+## dragoneggdrop.command.respawn.stop:
 **Description:** Grant access to the [/dragonrespawn stop](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragonrespawn) command  
 **Default:** Op
 
-## dragoneggdrop.respawn.start:
+## dragoneggdrop.command.respawn.start:
 **Description:** Grant access to the [/dragonrespawn start](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragonrespawn) command  
 **Default:** Op
 
-## dragoneggdrop.respawn.template:
+## dragoneggdrop.command.respawn.template:
 **Description:** Grant access to the [/dragonrespawn template](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragonrespawn) command  
 **Default:** Op
 
-## dragoneggdrop.template.*:
+## dragoneggdrop.command.template.*:
 **Description:** Grant access to the [/dragontemplate](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragontemplate) command and all its subcommands  
 **Default:** Op  
 **Children:**
-* [dragoneggdrop.template.list](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroptemplatelist)
-* [dragoneggdrop.template.info](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdroptemplateinfo)
+* [dragoneggdrop.command.template.list](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandtemplatelist)
+* [dragoneggdrop.command.template.info](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandtemplateinfo)
 
-## dragoneggdrop.template.list:
+## dragoneggdrop.command.template.list:
 **Description:** Grant access to the [/dragontemplate list](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragontemplate) command  
 **Default:** Op
 
-## dragoneggdrop.template.info
+## dragoneggdrop.command.template.info
 **Description:** Grant access to the [/dragontemplate <template> info](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragontemplate) command  
 **Default:** Op
