@@ -46,3 +46,7 @@ Permission nodes grant access to various features in **DragonEggDrop - Revival**
 ## dragoneggdrop.command.template.info
 **Description:** Grant access to the [/dragontemplate <template> info](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragontemplate) command  
 **Default:** Op
+
+## dragoneggdrop.command.template.generateloot
+**Description:** Grant access to the [/dragontemplate <template> generateloot](https://github.com/2008Choco/DragonEggDrop/wiki/DragonEggDrop-Commands#dragontemplate) command  
+**Default:** Op
