@@ -4,8 +4,21 @@ Permission nodes grant access to various features in **DragonEggDrop - Revival**
 **Description:** Grants access to all permission nodes in DragonEggDrop  
 **Default:** Op  
 **Children:**
+* [dragoneggdrop.overridecrystals](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropoverridecrystals)
+* [dragoneggdrop.command.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommand)
+
+## dragoneggdrop.overridecrystals
+**Description:** Override the allow-crystal-respawns configuration option and grant the ability to spawn dragons using crystals  
+**Default:** false
+
+## dragoneggdrop.command.*
+**Description:** Grant access to all commands in DragonEggDrop  
+**Default:** Op  
+**Children:**
 * [dragoneggdrop.command.reload](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandreload)
+* [dragoneggdrop.command.respawn](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandrespawn)
 * [dragoneggdrop.command.respawn.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandrespawn)
+* [dragoneggdrop.command.template](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandtemplate)
 * [dragoneggdrop.command.template.*](https://github.com/2008Choco/DragonEggDrop/wiki/Permission-Nodes#dragoneggdropcommandtemplate)
 
 ## dragoneggdrop.command.reload
