@@ -10,7 +10,7 @@ The basic structure of a DragonEggDrop loot table is as follows:
 {
     "egg": {
         "chance": 100.0,
-        "name": "The name of the dragon's egg - optional",
+        "name": "%dragon%'s egg - optional",
         "lore": [
             "The first line of lore for the dragon egg",
             "The second line of lore for the dragon egg",
@@ -24,7 +24,7 @@ The basic structure of a DragonEggDrop loot table is as follows:
             "commands": [
                 {
                     "weight": 1.0,
-                    "command": "minecraft:tellraw %dragoneggdrop_top_damager% {\"text\":\"Congratulations! You have killed \",\"color\":\"red\",\"extra\":[{\"text\":\"%dragoneggdrop_slain_dragon%\"}]}"
+                    "command": "minecraft:tellraw %dragoneggdrop_top_damager% {\"text\":\"Congratulations! You have killed \",\"color\":\"red\",\"extra\":[{\"text\":\"%dragon%\"}]}"
                 }
             ]
         }
